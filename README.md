@@ -57,7 +57,7 @@ Results
 
 The cost decreases as the number of iterations increases, showing that the Gradient Descent algorithm is learning the model parameters.
 
-![Cost vs Iterations](cost.png)
+![Cost vs Iterations](plot_cost.png)
 
 Technologies
 
