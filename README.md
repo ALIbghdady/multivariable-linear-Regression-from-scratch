@@ -15,7 +15,7 @@ Features
 
 Dataset
 
-The model uses a house price dataset with multiple features:
+The model uses a house price dataset from kaggle with multiple features:
 
 - Square Footage
 - Number of Bedrooms
